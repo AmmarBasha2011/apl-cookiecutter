@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة cookiecutter للغة APL
 
 قوالب المشاريع. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cookiecutter`.
